@@ -53,8 +53,7 @@
 - List: لتجميع نقاط الرسم البياني.
 
 ## المصادر
-- Microsoft Learn: https://learn.microsoft.com/dotnet/desktop/winforms/
-- تمت الاستعانة بمساعد ذكاء اصطناعي (Claude) في كتابة الكود ومراجعته وفي التوثيق.
+- Microsoft Learn: https://learn.microsoft.com/dotnet/desktop/winforms.
 
 ## فحص البرنامج
 | الحالة | النتيجة المتوقعة |
